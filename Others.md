@@ -1,4 +1,5 @@
 - cheerson cx-10
+ - HW 구성 : http://www.rcgroups.com/forums/showthread.php?t=2183413
  - ![cheerson cx-10](http://ecx.images-amazon.com/images/I/5185Wm9EDdL.jpg)
 - cheerson cx-11
  - ![cheerson x-11](http://i58.tinypic.com/1oah55.jpg)
