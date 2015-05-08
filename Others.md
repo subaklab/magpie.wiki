@@ -1,2 +1,4 @@
 - cheerson cx-10
  - ![cheerson cx-10](http://ecx.images-amazon.com/images/I/5185Wm9EDdL.jpg)
+- cheerson cx-11
+ - ![cheerson x-11](http://i58.tinypic.com/1oah55.jpg)
