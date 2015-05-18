@@ -1,2 +1,3 @@
 ## Subak Drone - magpie
- * [[cleanflight|https://github.com/cleanflight/cleanflight]]
+ * [[cleanflight github|https://github.com/cleanflight/cleanflight]]
+ * [[FPV team-blacksheep|http://team-blacksheep.com]]
