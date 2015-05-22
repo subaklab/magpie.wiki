@@ -3,7 +3,9 @@
 ### STM Firmware
 - 방법
   - 전체 그림
-   
+  - Happy Path
+   - 전원 On -> 프로펠러 구동
+   - 왼쪽 방향 전환   
 
 ### NRF51 BLE Firmware
 
