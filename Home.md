@@ -2,6 +2,7 @@
  * [[Crazyflie2|Crazyflie2]]
  * [[FPV Drone|FPV]]
  * [[관련업체|Company]]
+ * [[Drone발표|DroneTalk]]
 
 ## 장치
  * RC Controller
