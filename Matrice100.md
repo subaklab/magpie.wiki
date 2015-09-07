@@ -18,3 +18,4 @@
   * Image Processing
   * Map (Waypoint)
   * Control
+  * SDK
