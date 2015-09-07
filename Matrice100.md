@@ -11,6 +11,7 @@
   * Spectrometer
   * Guidance
   * Waypoint 
+  * Graph
   * Analysis(Image )
   * SDK
 
