@@ -10,10 +10,18 @@
   * Thermal Camera
   * Spectrometer
   * Guidance
+    * Collision Avoidance
   * Waypoint 
+    * Location mapping to map
+    * GPS mapping to map
   * Graph
-  * Analysis(Image )
+    * How to show data
+  * Analysis(Image)
+   * Image analysis
   * SDK
+   * Using our sensor
+   * Get Data
+   * Analysis
 
 ## Tech
   * Image Processing
