@@ -8,6 +8,7 @@
 
 ## Development
   * Thermal Camera
+  * Spectrometer
   * Guidance
   * Waypoint 
   * Analysis(Image )
