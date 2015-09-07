@@ -2,7 +2,11 @@
   * Matrice 100
   * Guidance
 
-## onBoard
+## OS
+  * Linux (Ubuntu or Debian)
+  * Windows
+
+## Onboard
   * Raspberry Pi 2
   * BeagleBone Black
 
