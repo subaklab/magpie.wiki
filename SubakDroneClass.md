@@ -14,9 +14,9 @@
   * DJI/3DR Solo 대상
   * 안드로이드/iOS 이용
   * 내용
-   * camera제어, Waypoint제어, 자동 비행, custom sensor 추가/제어
+    * camera제어, Waypoint제어, 자동 비행, custom sensor 추가/제어
   * 목표
-   * 각 제조사에서 제공하는 SDK를 짧은 시간내에 이해 및 활용하여 앱개발 
+    * 각 제조사에서 제공하는 SDK를 짧은 시간내에 이해 및 활용하여 앱개발 
  
 #  onBoard 개발 기업 대상
   * DJI Matrice 100대상 (AscTech예정)
@@ -27,5 +27,5 @@
   * linux 기초
   * 영상처리 : OpenCV
   * 목표
-   * 특정 산업적 목적에 부합하는 서비스 개발 및 활용
+    * 특정 산업적 목적에 부합하는 서비스 개발 및 활용
 
