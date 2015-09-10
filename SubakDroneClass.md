@@ -1,13 +1,22 @@
 #  드론 SW 교육 (일반)
  * 사용 보드
-  * STM32F407 보드로 PX4 Flight Control개발 (2만원 보드)
   * CrazePony STM32F103로 Flight Control개발 NonRTOS
+  * STM32F407 보드로 PX4 Flight Control개발 (2만원 보드)
   * CrazyFlie2.0과 비슷한 등급. RTOS)
  * 주변 장치
   * Frame, ESC, Propeller, 모터 (보드에 맞춰서 제작) -> FPV, 일반 대칭구조
  * 3일 과정
  * 목표
   * 드론 내부 동작을 Code레벨로 이해를 통해 포팅능력 배양
+ * ToDo
+  * 환경설정(keil -> gcc, linux, ...)
+  * 전체구조 그림
+  * 드론에 필요한 SW모듈(모터제어, stablize, )
+  * Firmware에서 하는 일
+  * 각 디렉토리별 하는 일
+  * 직접 해보기
+  * 테스팅
+  * 
 
 #  기업
  * Drone App개발
